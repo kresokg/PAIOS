@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "name": "factory-stage",
+  "description": "Approval-gated delegation of one exact production stage; does not execute the worker.",
+  "inputs": ["production", "stage"],
+  "steps": [{"id":"delegate", "action":"factory.delegate", "args":{"name":{"input":"production"},"stage":{"input":"stage"}}, "approval":true}]
+}

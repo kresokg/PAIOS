@@ -1,0 +1,19 @@
+PAIOS v7.0.0 verification report
+Environment: Linux, Python 3.13.5, SQLite 3.46.1.
+Executed unit/integration suites (separate invocations):
+CLI: 12 passed
+Architecture/concurrency: 10 passed (three batches; initial combined run exceeded tool timeout)
+Knowledge: 15 passed
+Context retrieval: 13 passed
+Semantic: 14 passed (test provider and local HTTP; no learned model)
+Library: 16 passed
+Workflows: 18 passed (rerun after factory bridge)
+Agents: 20 passed
+Dashboard HTTP: 16 passed (rerun after factory integration)
+Factory: 15 passed
+Total: 149 passed (133 previous, 16 new).
+Additional: JavaScript syntax checked with node --check; CLI version and factory help; full disposable factory demo completed 9/9 stages and ran 2 real Python assertions. Demo business material and reviews synthetic.
+Upgrade: v7 read a disposable workspace created by v6 executable (project, active session, knowledge index, registered worker); all 10 workspace file hashes unchanged. No migration needed for read compatibility. No real user workspace tested.
+Documentation: 445 relative links checked; no missing targets.
+Preservation: 144 prior files retained, 119 unchanged before report replacement. All release history and previous test sources included (two version/count assertions updated).
+Limitations: actual browser navigation/visual validation not performed; v6 browser smoke blocked by environment. No Windows/macOS or Python 3.9 test. No production AI worker or learned-model tests. Fixed sequential pipeline, no authenticated approvals, no autonomous scheduling/execution or OS sandbox. Verification gate is operator-attested, not automatic test execution. Reports do not certify release readiness or business value. Cooperative lock and two-catalog reservation are not a distributed transaction. Real project validation required.

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "name": "knowledge-refresh",
+  "description": "Refresh an explicitly chosen project and produce bounded local context.",
+  "inputs": ["projects", "project", "task"],
+  "steps": [
+    {"id": "index", "action": "knowledge.index", "args": {"project": {"input": "projects"}}, "approval": true},
+    {"id": "status", "action": "knowledge.status", "args": {}, "needs": ["index"]},
+    {"id": "context", "action": "context.keyword", "args": {"name": {"input": "project"}, "task": {"input": "task"}}, "needs": ["status"], "when": {"step": "status", "field": "exists", "equals": true}}
+  ]
+}

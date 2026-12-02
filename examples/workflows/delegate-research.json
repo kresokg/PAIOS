@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "name": "delegate-research",
+  "description": "Enqueue a research task after exact-operation approval. Does not launch a worker.",
+  "inputs": ["project", "objective"],
+  "steps": [
+    {"id": "delegate", "action": "task.delegate", "args": {"project": {"input": "project"}, "capability": "research", "objective": {"input": "objective"}, "acceptance": "Report sources, tradeoffs, limitations and actual work performed"}, "approval": true}
+  ]
+}

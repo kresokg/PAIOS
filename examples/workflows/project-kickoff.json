@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "project-kickoff",
+  "description": "Create a project, start a session, and retrieve local context and reusable assets.",
+  "inputs": ["project", "objective"],
+  "steps": [
+    {"id": "create", "action": "project.new", "args": {"name": {"input": "project"}, "template": "agentic", "description": {"input": "objective"}}, "approval": true},
+    {"id": "start", "action": "session.start", "args": {"name": {"input": "project"}, "objective": {"input": "objective"}}, "needs": ["create"], "approval": true},
+    {"id": "context", "action": "context.keyword", "args": {"name": {"input": "project"}, "task": {"input": "objective"}, "no_session": true}, "needs": ["start"]},
+    {"id": "assets", "action": "library.discover", "args": {"project": {"input": "project"}}, "needs": ["context"]}
+  ]
+}
