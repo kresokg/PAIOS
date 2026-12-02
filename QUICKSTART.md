@@ -1,98 +1,69 @@
-# PAIOS v7.0 — personal software factory
+# PAIOS quickstart
 
-**Current release:** 7.0.0. Start with the [factory quickstart](20-factory/QUICKSTART_V7.md), [command reference](20-factory/FACTORY_CLI.md), [architecture](20-factory/FACTORY_ARCHITECTURE.md), [production methodology](20-factory/PCVC_PRODUCTION.md) and [AI operations](20-factory/AI_FACTORY_OPERATIONS.md). The new Factory page and CLI coordinate evaluated ideas, nine production stages, accepted task reports, hash-bound evidence gates and PCVC progress. The workflow engine can delegate an explicitly named stage after approval. No new mandatory dependencies or migration of existing schemas. No automatic AI worker launch, test execution, publication or payment. Older release notes below are historical.
+PAIOS is a local workspace and command-line tool for AI-assisted projects. You direct the work; AI agents only act on what you approve. This page gets you from a fresh clone to your first project. For the full picture, see [README.md](README.md) and [PAIOS_HANDBOOK.md](PAIOS_HANDBOOK.md).
 
----
+## 1. Install
 
-# PAIOS v6.0 — graphical management environment
+Requires Python 3.9+ and nothing else. On Windows, use `python` if `python3` isn't available.
 
-**Current release:** 6.0.0. The local browser command center adds ten pages and 50 curated operations on top of existing services and CLI. Start with the [dashboard quickstart](19-dashboard/QUICKSTART_V6.md), [user guide](19-dashboard/DASHBOARD_USER_GUIDE.md), [operation reference](19-dashboard/DASHBOARD_OPERATIONS.md), [architecture](19-dashboard/DASHBOARD_ARCHITECTURE.md) and [security and troubleshooting](19-dashboard/LOCAL_SECURITY_AND_TROUBLESHOOTING.md). Launch with `python3 paios.py dashboard`. No new mandatory runtime dependencies or persisted schema. Older release notes below are historical.
-
-The UI is a single-user local interface with explicit confirmation and existing hash-bound approvals; not full CLI parity, a hosted service, an AI runner, an authentication system or sandbox. The existing CLI remains available. HTTP integration tests passed; the browser smoke test could not navigate localhost due to the managed test environment's browser policy. Real-browser and real-project validation remain outstanding.
-
----
-
-# PAIOS v5.0 — cooperative multi-agent orchestration
-
-**Current release:** 5.0.0. Start with [orchestration quickstart](18-agents/QUICKSTART_V5.md), [CLI reference](18-agents/ORCHESTRATION_CLI.md), [architecture](18-agents/ORCHESTRATION_ARCHITECTURE.md), [lease recovery](18-agents/LEASES_AND_RECOVERY.md) and [AI agent operations](18-agents/AI_AGENT_OPERATIONS.md). v5 adds a local agent registry, scoped leased tasks, reviewed reports and approval-gated workflow delegation. The external adapter is a manual/cooperative pull-and-report protocol, not an autonomous model runner. The built-in adapter runs two read-only operations. Older release notes below are historical.
-
----
-
-# PAIOS v4.0 — workflow automation engine
-
-**Current release:** 4.0.0. Start with [workflow quickstart](17-workflows/QUICKSTART_V4.md), [workflow CLI](17-workflows/WORKFLOW_CLI.md), [architecture](17-workflows/WORKFLOW_ARCHITECTURE.md), [recovery](17-workflows/WORKFLOW_RECOVERY.md) and [AI workflow operations](17-workflows/AI_WORKFLOW_OPERATIONS.md). All previous capabilities are preserved. Workflow definitions and run histories are additive local JSON; mutating steps require hash-bound approval. Earlier release descriptions below are historical where superseded.
-
----
-
-# PAIOS v3.3 — cross-project knowledge accumulation
-
-**Current release:** 3.3.0. Start with [library quickstart](16-library/QUICKSTART_V33.md), [library CLI](16-library/LIBRARY_CLI.md), [library architecture](16-library/LIBRARY_ARCHITECTURE.md), [asset review and reuse](16-library/ASSET_REVIEW_AND_REUSE.md), [AI library workflow](16-library/AI_LIBRARY_WORKFLOW.md) and [master architecture](architecture/MASTER_ARCHITECTURE.md). The additive library catalog records reviewed, hash-bound versions and reuse events. Existing schemas and commands remain compatible; keyword mode remains offline, optional semantic retrieval still requires a model. Older descriptions below are historical where superseded.
-
----
-
-# PAIOS v1.1 quickstart
-
-## 1. Select your environment
-Use [Linux](09-platform-guides/LINUX.md), [Windows](09-platform-guides/WINDOWS.md), [macOS](09-platform-guides/MACOS.md), [Android](09-platform-guides/ANDROID.md), [iOS/iPadOS](09-platform-guides/IOS.md), [cloud](09-platform-guides/CLOUD.md) or [remote server](09-platform-guides/REMOTE_SERVER.md). No installer is required: extract the ZIP into a fresh staging directory, then put the PAIOS folder in your chosen workspace. Use the actual path, not necessarily `~/workspace`.
-
-Suggested logical layout:
-
-```text
-workspace/
-  ai-native-operating-system/  # extracted PAIOS documents
-  projects/
-  knowledge/
-  library/
-  templates/
-  content/
-  portfolio/
-  business/
-  archive/
+```bash
+git clone https://github.com/kresokg/PAIOS.git
+cd PAIOS
+python3 paios.py --version     # 7.0.0
+python3 paios.py init          # create or repair the workspace
+python3 paios.py doctor        # read-only health check
 ```
 
-## 2. Upgrade from 1.0 (skip for a new installation)
-Back up the existing PAIOS and record its current revision. Extract the v1.1 ZIP to a fresh directory. Compare old and new, especially README, QUICKSTART, AGENTS, master index, handbook and changelog. Keep local customizations, merge deliberately, and do not overwrite existing project files. If using Git, commit reviewed changes on a separate branch. Verify links and agent context before switching the active root. Keep the old copy until acceptance checks pass. Roll back by restoring the previous root or reverting the reviewed upgrade, without discarding unrelated edits.
+The workspace defaults to `~/workspace`. Set `PAIOS_WORKSPACE`, or put `--workspace PATH` before any command, to use another location. `init` never overwrites existing files. Keep the PAIOS code and your workspace separate, and back up the workspace, including its hidden `.paios/` folder.
 
-## 3. Connect the AI
-Choose the relevant integration in [MASTER_INDEX.md](MASTER_INDEX.md). A chat-only model can use the standalone handbook; a coding agent needs the actual accessible root and project instructions. No AI provider is required by PAIOS itself.
+Platform notes: [Linux](09-platform-guides/LINUX.md) · [Windows](09-platform-guides/WINDOWS.md) · [macOS](09-platform-guides/MACOS.md) · [Android](09-platform-guides/ANDROID.md) · [iOS/iPadOS](09-platform-guides/IOS.md) · [Cloud](09-platform-guides/CLOUD.md) · [Remote server](09-platform-guides/REMOTE_SERVER.md)
 
-> Apply PAIOS v1.1. Read the PAIOS AGENTS.md and MASTER_INDEX.md at the path I supply, or use the attached handbook. Load the relevant procedure and the current project's instructions and status. Tell me which files you actually accessed and any limitations. Do not change existing projects until I authorize a specific task.
+## 2. Open the dashboard
 
-## 4. Start one small project
-Follow [first project](11-usage-guides/FIRST_PROJECT.md), or [project initialization](03-operations/PROJECT_INITIALIZATION.md) for your own idea. Use the smallest template that fits, define acceptance criteria, then authorize implementation and verification.
+```bash
+python3 paios.py dashboard
+```
+
+Open `http://127.0.0.1:8765/`. Keep the terminal running; Ctrl+C stops it. The dashboard is for you alone on this machine; don't expose it to a network. Everything it does is also available from the CLI. See the [dashboard user guide](19-dashboard/DASHBOARD_USER_GUIDE.md).
+
+## 3. Connect your AI
+
+Load [AGENTS.md](AGENTS.md) into your AI agent's context, then use [MASTER_INDEX.md](MASTER_INDEX.md) to load only the procedure a task needs. Notes for specific tools are in [10-ai-integrations](10-ai-integrations/). No AI provider is required by PAIOS itself.
+
+A starting prompt:
+
+> Apply PAIOS. Read AGENTS.md and MASTER_INDEX.md at the path I give you. Load the relevant procedure and the current project's instructions and status. Tell me which files you actually accessed and any limitations. Don't change existing projects until I authorize a specific task.
+
+## 4. Start a project
+
+```bash
+python3 paios.py project new my-first-project
+```
+
+Then follow [first project](11-usage-guides/FIRST_PROJECT.md). Use the smallest template that fits, define acceptance criteria, then authorize the work and verify it.
+
+To take an idea through the full production pipeline instead, follow the [factory quickstart](20-factory/QUICKSTART_V7.md).
 
 ## 5. End and resume
-Use [daily workflow](11-usage-guides/DAILY_WORKFLOW.md). Ask for a handoff with actual changes, tests, blockers and next action. Save it yourself if the agent cannot write. On a new device or provider, verify state before continuing.
 
-## 6. Success checklist
-- [ ] Files are accessible and backed up; workspace path recorded privately.
-- [ ] Agent loaded the intended PAIOS version and project instructions.
+Before you stop, save a handoff with the actual changes, tests, blockers and next step (`python3 paios.py session --help`). Next time, export context with `python3 paios.py context` and give it to your agent. See [daily workflow](11-usage-guides/DAILY_WORKFLOW.md).
+
+## 6. Go further
+
+| To… | Read |
+|---|---|
+| Search your projects' knowledge | [Knowledge](13-knowledge/QUICKSTART_V3.md) · [Context](14-context/QUICKSTART_V31.md) |
+| Add optional semantic search | [Semantic search](15-semantic/QUICKSTART_V32.md) |
+| Reuse assets across projects | [Library](16-library/QUICKSTART_V33.md) |
+| Automate repeated steps | [Workflows](17-workflows/QUICKSTART_V4.md) |
+| Hand tasks to AI agents | [Agents](18-agents/QUICKSTART_V5.md) |
+| Run an idea through production | [Factory](20-factory/QUICKSTART_V7.md) |
+
+## Checklist
+
+- [ ] `doctor` reports a healthy workspace, and the workspace is backed up.
+- [ ] Your agent loaded AGENTS.md and the project's instructions.
 - [ ] One small milestone has a clear deliverable and acceptance criteria.
-- [ ] Results are verified or explicitly marked untested.
-- [ ] Another session can resume using the handoff.
-- [ ] No secrets or unauthorized uploads, writes or publications.
-
-PAIOS v1.1 remains a documentation-based framework. No automated installation, sync or orchestration is included.
-
-## v3.1 context engine
-
-- [Quickstart](14-context/QUICKSTART_V31.md)
-- [Context CLI contract](14-context/CONTEXT_CLI.md)
-- [Context architecture and privacy](14-context/CONTEXT_ARCHITECTURE.md)
-- [AI context workflow](14-context/AI_CONTEXT_WORKFLOW.md)
-
-## v3.2 semantic intelligence
-
-- [Quickstart](15-semantic/QUICKSTART_V32.md)
-- [Semantic CLI](15-semantic/SEMANTIC_CLI.md)
-- [Embedding providers](15-semantic/EMBEDDING_PROVIDERS.md)
-- [Architecture and privacy](15-semantic/SEMANTIC_ARCHITECTURE.md)
-- [Evaluation and AI workflow](15-semantic/SEMANTIC_EVALUATION.md)
-
-## v3.3 reviewed reusable library
-
-- [Quickstart](16-library/QUICKSTART_V33.md)
-- [Library CLI and data contract](16-library/LIBRARY_CLI.md)
-- [Architecture, privacy and recovery](16-library/LIBRARY_ARCHITECTURE.md)
-- [Review, consolidation and reuse](16-library/ASSET_REVIEW_AND_REUSE.md)
-- [AI workflow](16-library/AI_LIBRARY_WORKFLOW.md)
+- [ ] Results are verified, or clearly marked untested.
+- [ ] Another session can resume from the handoff.
+- [ ] No secrets, unauthorized uploads, writes or publications.

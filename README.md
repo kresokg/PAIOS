@@ -2,7 +2,7 @@
 
 **Version 7.0.0** · local, documentation-driven project workspace and personal software factory
 
-PAIOS organizes AI-assisted learning, development, research and entrepreneurship around projects that accumulate working software, knowledge, reusable assets and opportunities. It combines a methodology (instructions, procedures and templates that any AI agent can read) with a local Python runtime (`paios.py`) for workspaces, projects, sessions, knowledge retrieval, workflows, agent coordination, a browser dashboard and the v7 factory.
+PAIOS organizes AI-assisted learning, development, research and entrepreneurship around projects that accumulate working software, knowledge, reusable assets and opportunities. It combines a methodology (instructions, procedures and templates that any AI agent can read) with a local Python runtime (`paios.py`) for workspaces, projects, sessions, knowledge retrieval, workflows, agent coordination, a browser dashboard and a software factory.
 
 PAIOS is **not** a Linux replacement, a hosted service or an autonomous AI runner. It never launches AI workers, runs tests, publishes or pays on its own; mutating steps require explicit, hash-bound human approval.
 
@@ -46,7 +46,7 @@ python3 -m unittest discover -s runtime-tests -v
 | `architecture/` | Master architecture, principles, data, security, interfaces, testing and versioning |
 | `templates/` | Reusable document templates |
 | `examples/` | Example agents, dashboard, factory and workflow definitions |
-| `docs/release/` | v7.0 release handbook and quickstart |
+| `docs/release/` | Release handbook and quickstart |
 | `PAIOS_HANDBOOK.md` | Full explanation of the system |
 | `CHANGELOG.md` | Release history from 1.0.0 to 7.0.0 |
 
@@ -54,14 +54,14 @@ python3 -m unittest discover -s runtime-tests -v
 
 | Module | Start with |
 | --- | --- |
-| Factory (v7) | [Quickstart](20-factory/QUICKSTART_V7.md) · [CLI](20-factory/FACTORY_CLI.md) · [Architecture](20-factory/FACTORY_ARCHITECTURE.md) · [Production methodology](20-factory/PCVC_PRODUCTION.md) · [AI operations](20-factory/AI_FACTORY_OPERATIONS.md) |
-| Dashboard (v6) | [Quickstart](19-dashboard/QUICKSTART_V6.md) · [User guide](19-dashboard/DASHBOARD_USER_GUIDE.md) · [Operations](19-dashboard/DASHBOARD_OPERATIONS.md) · [Security](19-dashboard/LOCAL_SECURITY_AND_TROUBLESHOOTING.md) |
-| Agents (v5) | [Quickstart](18-agents/QUICKSTART_V5.md) · [CLI](18-agents/ORCHESTRATION_CLI.md) · [Leases and recovery](18-agents/LEASES_AND_RECOVERY.md) |
-| Workflows (v4) | [Quickstart](17-workflows/QUICKSTART_V4.md) · [CLI](17-workflows/WORKFLOW_CLI.md) · [Recovery](17-workflows/WORKFLOW_RECOVERY.md) |
-| Library (v3.3) | [Quickstart](16-library/QUICKSTART_V33.md) · [CLI](16-library/LIBRARY_CLI.md) · [Review and reuse](16-library/ASSET_REVIEW_AND_REUSE.md) |
-| Semantic (v3.2) | [Quickstart](15-semantic/QUICKSTART_V32.md) · [CLI](15-semantic/SEMANTIC_CLI.md) · [Embedding providers](15-semantic/EMBEDDING_PROVIDERS.md) |
-| Context (v3.1) | [Quickstart](14-context/QUICKSTART_V31.md) · [CLI](14-context/CONTEXT_CLI.md) |
-| Knowledge (v3.0) | [Quickstart](13-knowledge/QUICKSTART_V3.md) · [CLI](13-knowledge/KNOWLEDGE_CLI.md) · [Privacy](13-knowledge/INDEX_PRIVACY.md) |
+| Factory | [Quickstart](20-factory/QUICKSTART_V7.md) · [CLI](20-factory/FACTORY_CLI.md) · [Architecture](20-factory/FACTORY_ARCHITECTURE.md) · [Production methodology](20-factory/PCVC_PRODUCTION.md) · [AI operations](20-factory/AI_FACTORY_OPERATIONS.md) |
+| Dashboard | [Quickstart](19-dashboard/QUICKSTART_V6.md) · [User guide](19-dashboard/DASHBOARD_USER_GUIDE.md) · [Operations](19-dashboard/DASHBOARD_OPERATIONS.md) · [Security](19-dashboard/LOCAL_SECURITY_AND_TROUBLESHOOTING.md) |
+| Agents | [Quickstart](18-agents/QUICKSTART_V5.md) · [CLI](18-agents/ORCHESTRATION_CLI.md) · [Leases and recovery](18-agents/LEASES_AND_RECOVERY.md) |
+| Workflows | [Quickstart](17-workflows/QUICKSTART_V4.md) · [CLI](17-workflows/WORKFLOW_CLI.md) · [Recovery](17-workflows/WORKFLOW_RECOVERY.md) |
+| Library | [Quickstart](16-library/QUICKSTART_V33.md) · [CLI](16-library/LIBRARY_CLI.md) · [Review and reuse](16-library/ASSET_REVIEW_AND_REUSE.md) |
+| Semantic search | [Quickstart](15-semantic/QUICKSTART_V32.md) · [CLI](15-semantic/SEMANTIC_CLI.md) · [Embedding providers](15-semantic/EMBEDDING_PROVIDERS.md) |
+| Context | [Quickstart](14-context/QUICKSTART_V31.md) · [CLI](14-context/CONTEXT_CLI.md) |
+| Knowledge | [Quickstart](13-knowledge/QUICKSTART_V3.md) · [CLI](13-knowledge/KNOWLEDGE_CLI.md) · [Privacy](13-knowledge/INDEX_PRIVACY.md) |
 | Runtime core | [12-runtime/](12-runtime/) |
 | Portability | [Platform independence](08-portability/PLATFORM_INDEPENDENCE.md) · [Design principles](08-portability/DESIGN_PRINCIPLES.md) |
 
