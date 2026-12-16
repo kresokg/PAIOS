@@ -78,4 +78,6 @@ Keep personal notes, private research, confidential client data and raw AI conve
 
 ## License
 
-No license is supplied yet. Choose one before distributing. Record meaningful changes in [CHANGELOG.md](CHANGELOG.md).
+PAIOS and its documentation are free to use, modify, and redistribute under the [MIT License](LICENSE), including for commercial purposes. Include the copyright and permission notices in all copies or substantial portions of PAIOS.
+
+Record meaningful changes in [CHANGELOG.md](CHANGELOG.md).

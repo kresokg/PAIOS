@@ -1,3 +1,9 @@
+# Unreleased
+
+- Added the [MIT License](LICENSE) for PAIOS and its documentation.
+
+---
+
 # v7.0.0 — Personal software factory
 
 - Evaluated idea registry and deterministic nine-stage production template.
